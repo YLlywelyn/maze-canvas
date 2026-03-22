@@ -1,0 +1,31 @@
+= "I'm so tired" software license 1.0 (no resale ver.)
+
+Copyright © 2026 Y Llywelyn
+
+This is anti-capitalist, anti-bigotry software, made by people who are tired of ill-intended organisations and individuals, and would rather not have those around their creations.
+
+Permission is granted, free of charge, to any user (be they a person or an organisation) obtaining a copy of this software, to use it for personal, commercial, or educational purposes, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in all copies or modified versions of this software.
+
+2. The user is one of the following:
+    a. An individual person, labouring for themselves
+    b. A non-profit organisation
+    c. An educational institution
+    d. An organization that seeks shared profit for all of its members, and allows non-members to set the cost of their labor
+
+3. If the user is an organization with owners, then all owners are workers and all workers are owners with equal equity and/or equal vote.
+
+4. If the user is an organization, then the user is not law enforcement or military, or working for or under either.
+
+5. the user does not use the software for ill-intentioned reasons, as determined by the authors of the software.  Said reasons include but are not limited to:
+    a. Bigotry, including but not limited to racism, xenophobia, homophobia, transphobia, ableism, sexism, antisemitism, religious intolerance
+    b. Pedophilia, zoophilia, and/or incest
+    c. Support for cops and/or the military
+    d. Any blockchain-related technology, including but not limited to cryptocurrencies
+
+6. The user does not promote or engage with any of the activities listed in the previous item, and is not affiliated with any group that promotes or engages with any of such activities.
+
+7. The user does not resell the software or any parts of it.
+
+This software is provided as is, without any warranty or condition.  In no event shall the authors be liable to anyone for any damages related to this software or this license, under any kind of legal claim.
