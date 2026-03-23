@@ -7,12 +7,84 @@
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
-        <link href="/style.css" rel="stylesheet" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+        <link href="./style.css" rel="stylesheet" />
     </head>
-    <body>
-        <div>
+    <body class="bg-dark text-light">
+        <div class="wrapper">
+            <div class="main-content">
+                <canvas id="theCanvas"></canvas>
+            </div>
+            
+            <button class="btn btn-light toggle-btn shadow-sm" onclick="toggleSidebar()">
+                <i class="bi bi-list fs-5"></i>
+            </button>
+            
+            <div class="sidebar bg-dark" id="sidebar">
+                <div class="sidebar-header p-3">
+                    <div class="text-center">
+                        <h5 class="mb-0">A Maze Generator by Y Llywelyn</h5>
+                        <p>My implementation of a maze generator, based on the book Mazes for Programmers by Jamis Buck.</p>
+                        <p class="text-warning">Warning: Using this tool to create large grids (larger than 21x21) may cause issues.</p>
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="row">
+                        <div class="col text-center"><label for="bgColour" class="form-label">Background Colour</label></div>
+                        <div class="col">
+                            <input id="bgColour" type="color" class="form-control form-control-color" value="#212529" />
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col text-center"><label for="fgColour" class="form-label">Line Colour</label></div>
+                        <div class="col">
+                            <input id="fgColour" type="color" class="form-control form-control-color" value="#f8f9fa" />
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col text-center"><label for="colCount" class="form-label">Collumn Count</label></div>
+                        <div class="col">
+                            <input id="colCount" type="number" class="form-control" value="7" min="3" max="35" />
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col text-center"><label for="rowCount" class="form-label">Row Count</label></div>
+                        <div class="col">
+                            <input id="rowCount" type="number" class="form-control" value="7" min="3" max="35" />
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col text-center"><label for="gridType" class="form-label">Grid Type</label></div>
+                        <div class="col text-center">
+                            <select id="gridType" class="form-select">
+                                <option value="SquareGrid">Square Grid</option>
+                                <option value="PolarGrid" disabled>Polar Grid</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col text-center"><label for="mazeAlgorithm" class="form-label">Maze Algorithm</label></div>
+                        <div class="col text-center">
+                            <select id="mazeAlgorithm" class="form-select">
+                                <option value="None">No Algorithm</option>
+                                <option value="RecursiveBacktracker">Recursive Backtracker</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col text-center">
+                            <button id="UpdateButton" class="btn btn-success">Update Maze</button>
+                        </div>
+                        <!--<div class="col text-center">
+                            <a id="downloadButton" target="_blank" role="button" href="" class="btn btn-info">Download Maze</a>
+                        </div>-->
+                    </div>
+                </div>
+            </div>
         </div>
+        
+        <script src="https://code.jquery.com/jquery-4.0.0.slim.min.js"></script>
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
-        <script src="/mazegen.js"></script>
+        <script src="./mazegen.js"></script>
     </body>
 <html>
